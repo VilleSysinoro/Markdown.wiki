@@ -1,0 +1,25 @@
+# Markdown-kieli
+Markdown-kielen avulla voidaan luoda dokumentteja, jotka sisältävät tekstejä, kuvia ja hyperlinkkejä. Muotoilu perustuu yksinkeraisiin muotolumerkkeihin eli tageihin.Kielen avulla tehtyjä dokumentteja voi upottaa **Web-sivuille**. Myös suositty ilmainen muistiinpanosovellus **Obsidian** perustuu Markdown-kieleen.
+
+
+![chrome_EKZUkLpmgw](https://github.com/user-attachments/assets/38e65069-a90a-41d5-9fba-f12ffce090f6)
+
+_Obsidian perustuu myös Markdown-kieleen._
+
+## Obsidianin lataaminen
+Obsidian on ilmainen kotikäyttäjille ja voittoa tavoittelemattomien organisaatioiden jäsenille.
+Sen voi ladata [täältä](https://obsidian.md/).
+
+# Powershell-oikeudet
+Jotta voit käyttää Visualstudio Codessa virtuaaliympäristöjä tarvitset oikeudet **PowerShell**-skriptien suorittamiseen. Se tehdään PowerShell-ikkunassa komennolla: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`.
+
+## Koodilohkot
+Koodilokolle ei ole valmista painiketta. Koodilohko alkaa kolmella _backtick_-merkillä ja päättyy kolmeen _backtick_-merkkiin. Alkumerkkien perään voi kirjoittaa ohjelmointikielen nimen:
+
+```python
+print('Hippopotamus')
+```
+| Sarakeotsikko 1 | Sarakeotsikko 2 |
+|---|---|
+Arvo 1 | Arvo 2
+Arvo A | Arvo B
