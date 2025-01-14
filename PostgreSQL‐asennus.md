@@ -1,3 +1,4 @@
+# Asetukset
 ```
 Installation Directory: C:\Program Files\PostgreSQL\17
 Server Installation Directory: C:\Program Files\PostgreSQL\17
